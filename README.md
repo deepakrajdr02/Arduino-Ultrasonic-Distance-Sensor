@@ -19,11 +19,11 @@ Formula:
 Distance = (Time* speed of sound)/2
 The division by 2 accounts for the opening and returning journey of the sound wave.
 # Connections:
-HR-SR04          Arduino Uno  
-VCC              5v  
-GND              GND  
-TRIG             Pin 10  
-ECHO             Pin 11   
+HR-SR04      —→    Arduino Uno  
+VCC          —→    5v  
+GND          —→    GND  
+TRIG         —→    Pin 10  
+ECHO         —→    Pin 11   
 
 # Applications 
 •Obstacle detection  
@@ -36,7 +36,7 @@ ECHO             Pin 11
 The measured distance is displayed on the Arduino Serial Monitor in cemtimeters.
 
 # 👩‍💻Author 
-Deepak Raj 
+Deepak Raj  
 B.Tech, Electronics & Communication Engineering(ECE), NIT Agartala 
 
 
