@@ -17,7 +17,6 @@ The sensor sends Ultrasonic pulses through its trigger pin. When these waves hit
 Arduino calculates the distance using the time taken by ultrasonic wave to travel. 
 Formula: 
 Distance = (Time* speed of sound)/2
-
 The division by 2 accounts for the opening and returning journey of the sound wave.
 # Connections:
 HR-SR04          Arduino Uno
@@ -38,7 +37,7 @@ The measured distance is displayed on the Arduino Serial Monitor in cemtimeters.
 
 # 👩‍💻Author 
 Deepak Raj
-B.Tech, Electronics & Communication Engineering(ECE), NIT Agartala 
+ B.Tech, Electronics & Communication Engineering(ECE), NIT Agartala 
 
 
 
