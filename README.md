@@ -1,7 +1,7 @@
-# Arduino-Ultrasonic-Distance-Sensor
+# 🔖Arduino-Ultrasonic-Distance-Sensor
 An Arduino-based Ultrasonic distance measurement project that uses the HC-SR04 sensor to measure the distance of nearby objects using ultrasonic waves.
 
-# 🔖About the Project
+# About the Project
 This Project demonstrates distance measurement using an Arduino Uno & an HR-SR04 sensor Ultrasonic Distance sensor.
 The Sensor measures the distance of an Object by transmitting ultrasonic sound waves and calculating the time for the reflected waves to return.
 
