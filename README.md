@@ -37,7 +37,7 @@ The measured distance is displayed on the Arduino Serial Monitor in cemtimeters.
 
 # 👩‍💻Author 
 Deepak Raj
- B.Tech, Electronics & Communication Engineering(ECE), NIT Agartala 
+B.Tech, Electronics & Communication Engineering(ECE), NIT Agartala 
 
 
 
