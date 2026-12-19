@@ -6,11 +6,15 @@ This Project demonstrates distance measurement using an Arduino Uno & an HR-SR04
 The Sensor measures the distance of an Object by transmitting ultrasonic sound waves and calculating the time for the reflected waves to return.
 
 # 🛠️Components Required
-•Arduino UNO
+•Arduino UNO 
+
 •HC-SR04 Ultrasonic Sensor
-•Jumper wires
-•USB cables
-•Breadboard(taken as optional here)
+ 
+•Jumper wires 
+
+•USB cables 
+
+•Breadboard(taken as optional here) 
 
 # Working Principle
 The sensor sends Ultrasonic pulses through its trigger pin. When these waves hit an object, they reflect back and are received by the Echo pin.
